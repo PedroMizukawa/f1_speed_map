@@ -2,6 +2,8 @@
 
 Visualize Formula 1 qualifying telemetry directly on the track. The fastest lap of a driver is drawn on the circuit and colored by speed, and two drivers are shown as animated markers with a live speed readout.
 
+![Demo](demo.gif)
+
 ## Features
 
 - Track map colored by speed (km/h), using a color scale and color bar
